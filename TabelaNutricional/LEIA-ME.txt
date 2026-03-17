@@ -1,0 +1,78 @@
+========================================
+GERADOR DE TABELA NUTRICIONAL
+Guia rapido de uso
+========================================
+
+Este programa permite gerar uma tabela nutricional simples
+a partir de informacoes digitadas pelo usuario.
+
+O arquivo gerado pode ser salvo em qualquer pasta do computador
+e aberto no navegador para visualizar ou imprimir.
+
+----------------------------------------
+COMO USAR
+----------------------------------------
+
+1 - Abra o programa.
+
+2 - Preencha os campos da interface.
+
+Campos obrigatorios:
+- Porcoes por embalagem
+- Calorias (kcal)
+- Carboidratos (g)
+
+Se algum desses campos nao for preenchido,
+o programa mostrara uma mensagem de erro.
+
+3 - Os outros campos sao opcionais:
+- Proteinas
+- Gorduras totais
+- Sodio
+- Ingredientes
+
+Se voce nao preencher um campo opcional,
+ele nao aparecera na tabela final.
+
+4 - Clique em "Salvar como".
+
+Escolha:
+- a pasta onde deseja salvar
+- o nome do arquivo
+
+Exemplo:
+C:\Users\SeuNome\Desktop\rotulo.html
+
+5 - Clique em "Gerar".
+
+O programa ira criar o arquivo com a tabela nutricional.
+
+6 - Clique em "Visualizar" para abrir o arquivo
+no navegador e ver como ficou a tabela.
+
+7 - Se quiser apagar os dados digitados,
+clique no botao "Limpar".
+
+----------------------------------------
+ARQUIVO GERADO
+----------------------------------------
+
+O programa gera um arquivo HTML.
+
+Esse arquivo pode ser:
+- aberto em qualquer navegador
+- impresso
+- convertido para PDF pelo navegador
+
+----------------------------------------
+OBSERVACOES
+----------------------------------------
+
+Este programa foi desenvolvido para facilitar
+a criacao de tabelas nutricionais simples.
+
+Campos vazios nao aparecem na tabela final.
+
+----------------------------------------
+FIM DO GUIA
+----------------------------------------
